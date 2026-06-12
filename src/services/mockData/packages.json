@@ -1,0 +1,59 @@
+[
+  {
+    "id": "asian-heritage-trail",
+    "name": "Mystical Golden Triangle & Temples",
+    "countries": [
+      "India",
+      "Thailand",
+      "Vietnam"
+    ],
+    "duration": "12 Days",
+    "budgetType": "Budget",
+    "totalCost": 1450,
+    "tags": [
+      "Cultural",
+      "Historical",
+      "Food"
+    ],
+    "image": "https://images.unsplash.com/photo-1528181304800-2f1908c39e63?auto=format&fit=crop&w=600&q=80",
+    "description": "A rich tour through historical Delhi & Agra, the golden temples of Bangkok, and the ancient towns of Vietnam."
+  },
+  {
+    "id": "scandinavian-aurora-fjords",
+    "name": "Arctic Wonders: Fjords & Northern Lights",
+    "countries": [
+      "Norway",
+      "Iceland",
+      "Sweden"
+    ],
+    "duration": "10 Days",
+    "budgetType": "Luxury",
+    "totalCost": 3800,
+    "tags": [
+      "Nature",
+      "Adventure",
+      "Luxury"
+    ],
+    "image": "https://images.unsplash.com/photo-1527004013197-933c4bb611b3?auto=format&fit=crop&w=600&q=80",
+    "description": "Witness the magical Aurora Borealis in Norway, dip in Iceland's Blue Lagoon, and stay in Sweden's Ice Hotel."
+  },
+  {
+    "id": "alpine-railways-lakes",
+    "name": "Grand Alps Train & Glacier Expedition",
+    "countries": [
+      "Switzerland",
+      "Austria",
+      "Italy"
+    ],
+    "duration": "8 Days",
+    "budgetType": "Premium",
+    "totalCost": 2400,
+    "tags": [
+      "Nature",
+      "Luxury",
+      "Historical"
+    ],
+    "image": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=600&q=80",
+    "description": "Travel through snow-capped Swiss mountains on the Glacier Express, explore Salzburg, and finish in romantic Venice."
+  }
+]

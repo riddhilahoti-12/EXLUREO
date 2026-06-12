@@ -1,0 +1,3371 @@
+[
+  {
+    "id": "afghanistan",
+    "name": "Afghanistan",
+    "continent": "asia",
+    "flag": "🌍",
+    "rating": 4.2,
+    "budget": 884,
+    "bestSeason": "Dec - Feb",
+    "tripDays": 8,
+    "heroImage": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 82,
+    "adventureScore": 89,
+    "luxuryScore": 53,
+    "places": [
+      "afghanistan-landmark"
+    ]
+  },
+  {
+    "id": "armenia",
+    "name": "Armenia",
+    "continent": "asia",
+    "flag": "🌍",
+    "rating": 4.2,
+    "budget": 1770,
+    "bestSeason": "May - Oct",
+    "tripDays": 5,
+    "heroImage": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 85,
+    "adventureScore": 48,
+    "luxuryScore": 68,
+    "places": [
+      "armenia-landmark"
+    ]
+  },
+  {
+    "id": "azerbaijan",
+    "name": "Azerbaijan",
+    "continent": "asia",
+    "flag": "🌍",
+    "rating": 4.1,
+    "budget": 2805,
+    "bestSeason": "May - Oct",
+    "tripDays": 10,
+    "heroImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 92,
+    "adventureScore": 67,
+    "luxuryScore": 86,
+    "places": [
+      "azerbaijan-landmark"
+    ]
+  },
+  {
+    "id": "bahrain",
+    "name": "Bahrain",
+    "continent": "asia",
+    "flag": "🌍",
+    "rating": 4.4,
+    "budget": 2855,
+    "bestSeason": "Nov - Apr",
+    "tripDays": 10,
+    "heroImage": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 73,
+    "adventureScore": 63,
+    "luxuryScore": 50,
+    "places": [
+      "bahrain-landmark"
+    ]
+  },
+  {
+    "id": "bangladesh",
+    "name": "Bangladesh",
+    "continent": "asia",
+    "flag": "🌍",
+    "rating": 4.4,
+    "budget": 1537,
+    "bestSeason": "Nov - Apr",
+    "tripDays": 7,
+    "heroImage": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 86,
+    "adventureScore": 56,
+    "luxuryScore": 80,
+    "places": [
+      "bangladesh-landmark"
+    ]
+  },
+  {
+    "id": "bhutan",
+    "name": "Bhutan",
+    "continent": "asia",
+    "flag": "🌍",
+    "rating": 4,
+    "budget": 827,
+    "bestSeason": "Nov - Apr",
+    "tripDays": 8,
+    "heroImage": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 89,
+    "adventureScore": 83,
+    "luxuryScore": 42,
+    "places": [
+      "bhutan-landmark"
+    ]
+  },
+  {
+    "id": "brunei",
+    "name": "Brunei",
+    "continent": "asia",
+    "flag": "🌍",
+    "rating": 4.2,
+    "budget": 2437,
+    "bestSeason": "Sep - Nov",
+    "tripDays": 9,
+    "heroImage": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 81,
+    "adventureScore": 84,
+    "luxuryScore": 43,
+    "places": [
+      "brunei-landmark"
+    ]
+  },
+  {
+    "id": "cambodia",
+    "name": "Cambodia",
+    "continent": "asia",
+    "flag": "🌍",
+    "rating": 4.4,
+    "budget": 1927,
+    "bestSeason": "Sep - Nov",
+    "tripDays": 10,
+    "heroImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 79,
+    "adventureScore": 60,
+    "luxuryScore": 49,
+    "places": [
+      "cambodia-landmark"
+    ]
+  },
+  {
+    "id": "china",
+    "name": "China",
+    "continent": "asia",
+    "flag": "🌍",
+    "rating": 4.7,
+    "budget": 2024,
+    "bestSeason": "Nov - Apr",
+    "tripDays": 9,
+    "heroImage": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 85,
+    "adventureScore": 41,
+    "luxuryScore": 63,
+    "places": [
+      "china-landmark"
+    ]
+  },
+  {
+    "id": "cyprus",
+    "name": "Cyprus",
+    "continent": "asia",
+    "flag": "🌍",
+    "rating": 4.3,
+    "budget": 2564,
+    "bestSeason": "May - Oct",
+    "tripDays": 10,
+    "heroImage": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 89,
+    "adventureScore": 65,
+    "luxuryScore": 86,
+    "places": [
+      "cyprus-landmark"
+    ]
+  },
+  {
+    "id": "georgia",
+    "name": "Georgia",
+    "continent": "asia",
+    "flag": "🌍",
+    "rating": 4.1,
+    "budget": 1205,
+    "bestSeason": "May - Oct",
+    "tripDays": 8,
+    "heroImage": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 71,
+    "adventureScore": 75,
+    "luxuryScore": 58,
+    "places": [
+      "georgia-landmark"
+    ]
+  },
+  {
+    "id": "india",
+    "name": "India",
+    "continent": "asia",
+    "flag": "🇮🇳",
+    "rating": 4.8,
+    "budget": 900,
+    "bestSeason": "Nov - Mar",
+    "tripDays": 8,
+    "heroImage": "https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=1200&q=80",
+    "popularityScore": 95,
+    "adventureScore": 80,
+    "luxuryScore": 85,
+    "places": [
+      "taj-mahal",
+      "goa-beaches",
+      "leh-ladakh"
+    ]
+  },
+  {
+    "id": "indonesia",
+    "name": "Indonesia",
+    "continent": "asia",
+    "flag": "🌍",
+    "rating": 4.1,
+    "budget": 2833,
+    "bestSeason": "Dec - Feb",
+    "tripDays": 7,
+    "heroImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 90,
+    "adventureScore": 91,
+    "luxuryScore": 52,
+    "places": [
+      "indonesia-landmark"
+    ]
+  },
+  {
+    "id": "iran",
+    "name": "Iran",
+    "continent": "asia",
+    "flag": "🌍",
+    "rating": 4.4,
+    "budget": 1746,
+    "bestSeason": "May - Oct",
+    "tripDays": 10,
+    "heroImage": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 73,
+    "adventureScore": 40,
+    "luxuryScore": 63,
+    "places": [
+      "iran-landmark"
+    ]
+  },
+  {
+    "id": "iraq",
+    "name": "Iraq",
+    "continent": "asia",
+    "flag": "🌍",
+    "rating": 4.2,
+    "budget": 1290,
+    "bestSeason": "Sep - Nov",
+    "tripDays": 10,
+    "heroImage": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 73,
+    "adventureScore": 42,
+    "luxuryScore": 84,
+    "places": [
+      "iraq-landmark"
+    ]
+  },
+  {
+    "id": "israel",
+    "name": "Israel",
+    "continent": "asia",
+    "flag": "🌍",
+    "rating": 4.6,
+    "budget": 1199,
+    "bestSeason": "Dec - Feb",
+    "tripDays": 10,
+    "heroImage": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 91,
+    "adventureScore": 69,
+    "luxuryScore": 94,
+    "places": [
+      "israel-landmark"
+    ]
+  },
+  {
+    "id": "japan",
+    "name": "Japan",
+    "continent": "asia",
+    "flag": "🇯🇵",
+    "rating": 4.8,
+    "budget": 2500,
+    "bestSeason": "Jun - Sep",
+    "tripDays": 8,
+    "heroImage": "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1200&q=80",
+    "popularityScore": 95,
+    "adventureScore": 80,
+    "luxuryScore": 85,
+    "places": [
+      "mount-fuji",
+      "kyoto-temples"
+    ]
+  },
+  {
+    "id": "jordan",
+    "name": "Jordan",
+    "continent": "asia",
+    "flag": "🌍",
+    "rating": 4.2,
+    "budget": 1269,
+    "bestSeason": "May - Oct",
+    "tripDays": 9,
+    "heroImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 84,
+    "adventureScore": 88,
+    "luxuryScore": 65,
+    "places": [
+      "jordan-landmark"
+    ]
+  },
+  {
+    "id": "kazakhstan",
+    "name": "Kazakhstan",
+    "continent": "asia",
+    "flag": "🌍",
+    "rating": 4.8,
+    "budget": 1113,
+    "bestSeason": "Sep - Nov",
+    "tripDays": 5,
+    "heroImage": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 79,
+    "adventureScore": 72,
+    "luxuryScore": 44,
+    "places": [
+      "kazakhstan-landmark"
+    ]
+  },
+  {
+    "id": "kuwait",
+    "name": "Kuwait",
+    "continent": "asia",
+    "flag": "🌍",
+    "rating": 4.6,
+    "budget": 2750,
+    "bestSeason": "Dec - Feb",
+    "tripDays": 5,
+    "heroImage": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 91,
+    "adventureScore": 68,
+    "luxuryScore": 87,
+    "places": [
+      "kuwait-landmark"
+    ]
+  },
+  {
+    "id": "kyrgyzstan",
+    "name": "Kyrgyzstan",
+    "continent": "asia",
+    "flag": "🌍",
+    "rating": 4.1,
+    "budget": 2690,
+    "bestSeason": "May - Oct",
+    "tripDays": 5,
+    "heroImage": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 74,
+    "adventureScore": 70,
+    "luxuryScore": 94,
+    "places": [
+      "kyrgyzstan-landmark"
+    ]
+  },
+  {
+    "id": "laos",
+    "name": "Laos",
+    "continent": "asia",
+    "flag": "🌍",
+    "rating": 4.5,
+    "budget": 1403,
+    "bestSeason": "Nov - Apr",
+    "tripDays": 7,
+    "heroImage": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 63,
+    "adventureScore": 66,
+    "luxuryScore": 94,
+    "places": [
+      "laos-landmark"
+    ]
+  },
+  {
+    "id": "lebanon",
+    "name": "Lebanon",
+    "continent": "asia",
+    "flag": "🌍",
+    "rating": 4,
+    "budget": 708,
+    "bestSeason": "Nov - Apr",
+    "tripDays": 9,
+    "heroImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 60,
+    "adventureScore": 83,
+    "luxuryScore": 65,
+    "places": [
+      "lebanon-landmark"
+    ]
+  },
+  {
+    "id": "malaysia",
+    "name": "Malaysia",
+    "continent": "asia",
+    "flag": "🌍",
+    "rating": 4,
+    "budget": 2133,
+    "bestSeason": "Dec - Feb",
+    "tripDays": 6,
+    "heroImage": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 63,
+    "adventureScore": 58,
+    "luxuryScore": 87,
+    "places": [
+      "malaysia-landmark"
+    ]
+  },
+  {
+    "id": "maldives",
+    "name": "Maldives",
+    "continent": "asia",
+    "flag": "🇲🇻",
+    "rating": 4.6,
+    "budget": 1149,
+    "bestSeason": "Dec - Feb",
+    "tripDays": 9,
+    "heroImage": "https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=1200&q=80",
+    "popularityScore": 89,
+    "adventureScore": 65,
+    "luxuryScore": 48,
+    "places": [
+      "maldives-landmark"
+    ]
+  },
+  {
+    "id": "mongolia",
+    "name": "Mongolia",
+    "continent": "asia",
+    "flag": "🌍",
+    "rating": 4.7,
+    "budget": 2147,
+    "bestSeason": "May - Oct",
+    "tripDays": 7,
+    "heroImage": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 68,
+    "adventureScore": 40,
+    "luxuryScore": 62,
+    "places": [
+      "mongolia-landmark"
+    ]
+  },
+  {
+    "id": "myanmar",
+    "name": "Myanmar",
+    "continent": "asia",
+    "flag": "🌍",
+    "rating": 4.6,
+    "budget": 1652,
+    "bestSeason": "Nov - Apr",
+    "tripDays": 10,
+    "heroImage": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 70,
+    "adventureScore": 53,
+    "luxuryScore": 43,
+    "places": [
+      "myanmar-landmark"
+    ]
+  },
+  {
+    "id": "nepal",
+    "name": "Nepal",
+    "continent": "asia",
+    "flag": "🌍",
+    "rating": 4.9,
+    "budget": 1983,
+    "bestSeason": "Nov - Apr",
+    "tripDays": 5,
+    "heroImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 61,
+    "adventureScore": 78,
+    "luxuryScore": 72,
+    "places": [
+      "nepal-landmark"
+    ]
+  },
+  {
+    "id": "north-korea",
+    "name": "North Korea",
+    "continent": "asia",
+    "flag": "🌍",
+    "rating": 4.5,
+    "budget": 2195,
+    "bestSeason": "May - Oct",
+    "tripDays": 9,
+    "heroImage": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 62,
+    "adventureScore": 71,
+    "luxuryScore": 54,
+    "places": [
+      "north-korea-landmark"
+    ]
+  },
+  {
+    "id": "oman",
+    "name": "Oman",
+    "continent": "asia",
+    "flag": "🌍",
+    "rating": 4.1,
+    "budget": 1242,
+    "bestSeason": "Nov - Apr",
+    "tripDays": 8,
+    "heroImage": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 76,
+    "adventureScore": 55,
+    "luxuryScore": 50,
+    "places": [
+      "oman-landmark"
+    ]
+  },
+  {
+    "id": "pakistan",
+    "name": "Pakistan",
+    "continent": "asia",
+    "flag": "🌍",
+    "rating": 4.1,
+    "budget": 1475,
+    "bestSeason": "Sep - Nov",
+    "tripDays": 5,
+    "heroImage": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 92,
+    "adventureScore": 78,
+    "luxuryScore": 93,
+    "places": [
+      "pakistan-landmark"
+    ]
+  },
+  {
+    "id": "palestine",
+    "name": "Palestine",
+    "continent": "asia",
+    "flag": "🌍",
+    "rating": 4.2,
+    "budget": 1342,
+    "bestSeason": "May - Oct",
+    "tripDays": 10,
+    "heroImage": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 86,
+    "adventureScore": 90,
+    "luxuryScore": 43,
+    "places": [
+      "palestine-landmark"
+    ]
+  },
+  {
+    "id": "philippines",
+    "name": "Philippines",
+    "continent": "asia",
+    "flag": "🌍",
+    "rating": 4.1,
+    "budget": 1556,
+    "bestSeason": "Sep - Nov",
+    "tripDays": 10,
+    "heroImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 78,
+    "adventureScore": 42,
+    "luxuryScore": 70,
+    "places": [
+      "philippines-landmark"
+    ]
+  },
+  {
+    "id": "qatar",
+    "name": "Qatar",
+    "continent": "asia",
+    "flag": "🌍",
+    "rating": 4.5,
+    "budget": 1969,
+    "bestSeason": "Nov - Apr",
+    "tripDays": 6,
+    "heroImage": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 92,
+    "adventureScore": 52,
+    "luxuryScore": 82,
+    "places": [
+      "qatar-landmark"
+    ]
+  },
+  {
+    "id": "saudi-arabia",
+    "name": "Saudi Arabia",
+    "continent": "asia",
+    "flag": "🌍",
+    "rating": 4.3,
+    "budget": 2519,
+    "bestSeason": "Dec - Feb",
+    "tripDays": 5,
+    "heroImage": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 66,
+    "adventureScore": 62,
+    "luxuryScore": 74,
+    "places": [
+      "saudi-arabia-landmark"
+    ]
+  },
+  {
+    "id": "singapore",
+    "name": "Singapore",
+    "continent": "asia",
+    "flag": "🇸🇬",
+    "rating": 4.3,
+    "budget": 1605,
+    "bestSeason": "Nov - Apr",
+    "tripDays": 9,
+    "heroImage": "https://images.unsplash.com/photo-1525625293386-3f8f99389edd?auto=format&fit=crop&w=1200&q=80",
+    "popularityScore": 78,
+    "adventureScore": 86,
+    "luxuryScore": 56,
+    "places": [
+      "singapore-landmark"
+    ]
+  },
+  {
+    "id": "south-korea",
+    "name": "South Korea",
+    "continent": "asia",
+    "flag": "🌍",
+    "rating": 4,
+    "budget": 1589,
+    "bestSeason": "Dec - Feb",
+    "tripDays": 6,
+    "heroImage": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 65,
+    "adventureScore": 49,
+    "luxuryScore": 77,
+    "places": [
+      "south-korea-landmark"
+    ]
+  },
+  {
+    "id": "sri-lanka",
+    "name": "Sri Lanka",
+    "continent": "asia",
+    "flag": "🌍",
+    "rating": 4.3,
+    "budget": 2437,
+    "bestSeason": "Sep - Nov",
+    "tripDays": 9,
+    "heroImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 86,
+    "adventureScore": 57,
+    "luxuryScore": 90,
+    "places": [
+      "sri-lanka-landmark"
+    ]
+  },
+  {
+    "id": "syria",
+    "name": "Syria",
+    "continent": "asia",
+    "flag": "🌍",
+    "rating": 4.7,
+    "budget": 2247,
+    "bestSeason": "Dec - Feb",
+    "tripDays": 6,
+    "heroImage": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 63,
+    "adventureScore": 41,
+    "luxuryScore": 58,
+    "places": [
+      "syria-landmark"
+    ]
+  },
+  {
+    "id": "taiwan",
+    "name": "Taiwan",
+    "continent": "asia",
+    "flag": "🌍",
+    "rating": 4.2,
+    "budget": 1041,
+    "bestSeason": "Sep - Nov",
+    "tripDays": 5,
+    "heroImage": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 93,
+    "adventureScore": 81,
+    "luxuryScore": 66,
+    "places": [
+      "taiwan-landmark"
+    ]
+  },
+  {
+    "id": "tajikistan",
+    "name": "Tajikistan",
+    "continent": "asia",
+    "flag": "🌍",
+    "rating": 4.5,
+    "budget": 2411,
+    "bestSeason": "Nov - Apr",
+    "tripDays": 8,
+    "heroImage": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 74,
+    "adventureScore": 60,
+    "luxuryScore": 53,
+    "places": [
+      "tajikistan-landmark"
+    ]
+  },
+  {
+    "id": "thailand",
+    "name": "Thailand",
+    "continent": "asia",
+    "flag": "🇹🇭",
+    "rating": 4.8,
+    "budget": 900,
+    "bestSeason": "Nov - Mar",
+    "tripDays": 8,
+    "heroImage": "https://images.unsplash.com/photo-1528181304800-2f1908c39e63?auto=format&fit=crop&w=1200&q=80",
+    "popularityScore": 95,
+    "adventureScore": 80,
+    "luxuryScore": 85,
+    "places": [
+      "phi-phi-islands"
+    ]
+  },
+  {
+    "id": "timor-leste",
+    "name": "Timor-Leste",
+    "continent": "asia",
+    "flag": "🌍",
+    "rating": 4.5,
+    "budget": 2506,
+    "bestSeason": "Nov - Apr",
+    "tripDays": 6,
+    "heroImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 79,
+    "adventureScore": 43,
+    "luxuryScore": 77,
+    "places": [
+      "timor-leste-landmark"
+    ]
+  },
+  {
+    "id": "turkey",
+    "name": "Turkey",
+    "continent": "asia",
+    "flag": "🌍",
+    "rating": 4,
+    "budget": 1231,
+    "bestSeason": "Sep - Nov",
+    "tripDays": 9,
+    "heroImage": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 94,
+    "adventureScore": 89,
+    "luxuryScore": 76,
+    "places": [
+      "turkey-landmark"
+    ]
+  },
+  {
+    "id": "turkmenistan",
+    "name": "Turkmenistan",
+    "continent": "asia",
+    "flag": "🌍",
+    "rating": 4.4,
+    "budget": 2461,
+    "bestSeason": "Dec - Feb",
+    "tripDays": 6,
+    "heroImage": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 62,
+    "adventureScore": 83,
+    "luxuryScore": 47,
+    "places": [
+      "turkmenistan-landmark"
+    ]
+  },
+  {
+    "id": "uae",
+    "name": "UAE",
+    "continent": "asia",
+    "flag": "🌍",
+    "rating": 4.9,
+    "budget": 2353,
+    "bestSeason": "Nov - Apr",
+    "tripDays": 10,
+    "heroImage": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 80,
+    "adventureScore": 40,
+    "luxuryScore": 52,
+    "places": [
+      "uae-landmark"
+    ]
+  },
+  {
+    "id": "uzbekistan",
+    "name": "Uzbekistan",
+    "continent": "asia",
+    "flag": "🌍",
+    "rating": 4.4,
+    "budget": 2580,
+    "bestSeason": "Dec - Feb",
+    "tripDays": 6,
+    "heroImage": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 81,
+    "adventureScore": 67,
+    "luxuryScore": 78,
+    "places": [
+      "uzbekistan-landmark"
+    ]
+  },
+  {
+    "id": "vietnam",
+    "name": "Vietnam",
+    "continent": "asia",
+    "flag": "🌍",
+    "rating": 4.2,
+    "budget": 623,
+    "bestSeason": "Nov - Apr",
+    "tripDays": 10,
+    "heroImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 81,
+    "adventureScore": 79,
+    "luxuryScore": 59,
+    "places": [
+      "vietnam-landmark"
+    ]
+  },
+  {
+    "id": "yemen",
+    "name": "Yemen",
+    "continent": "asia",
+    "flag": "🌍",
+    "rating": 4.5,
+    "budget": 2760,
+    "bestSeason": "May - Oct",
+    "tripDays": 10,
+    "heroImage": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 65,
+    "adventureScore": 51,
+    "luxuryScore": 89,
+    "places": [
+      "yemen-landmark"
+    ]
+  },
+  {
+    "id": "albania",
+    "name": "Albania",
+    "continent": "europe",
+    "flag": "🌍",
+    "rating": 4,
+    "budget": 1887,
+    "bestSeason": "Dec - Feb",
+    "tripDays": 7,
+    "heroImage": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 78,
+    "adventureScore": 50,
+    "luxuryScore": 77,
+    "places": [
+      "albania-landmark"
+    ]
+  },
+  {
+    "id": "andorra",
+    "name": "Andorra",
+    "continent": "europe",
+    "flag": "🌍",
+    "rating": 4.9,
+    "budget": 2501,
+    "bestSeason": "Sep - Nov",
+    "tripDays": 5,
+    "heroImage": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 85,
+    "adventureScore": 51,
+    "luxuryScore": 41,
+    "places": [
+      "andorra-landmark"
+    ]
+  },
+  {
+    "id": "austria",
+    "name": "Austria",
+    "continent": "europe",
+    "flag": "🌍",
+    "rating": 4.1,
+    "budget": 1110,
+    "bestSeason": "May - Oct",
+    "tripDays": 6,
+    "heroImage": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 73,
+    "adventureScore": 94,
+    "luxuryScore": 70,
+    "places": [
+      "austria-landmark"
+    ]
+  },
+  {
+    "id": "belarus",
+    "name": "Belarus",
+    "continent": "europe",
+    "flag": "🌍",
+    "rating": 4.7,
+    "budget": 1618,
+    "bestSeason": "May - Oct",
+    "tripDays": 8,
+    "heroImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 64,
+    "adventureScore": 63,
+    "luxuryScore": 57,
+    "places": [
+      "belarus-landmark"
+    ]
+  },
+  {
+    "id": "belgium",
+    "name": "Belgium",
+    "continent": "europe",
+    "flag": "🌍",
+    "rating": 4.2,
+    "budget": 1438,
+    "bestSeason": "Dec - Feb",
+    "tripDays": 7,
+    "heroImage": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 76,
+    "adventureScore": 89,
+    "luxuryScore": 85,
+    "places": [
+      "belgium-landmark"
+    ]
+  },
+  {
+    "id": "bosnia-and-herzegovina",
+    "name": "Bosnia and Herzegovina",
+    "continent": "europe",
+    "flag": "🌍",
+    "rating": 4.8,
+    "budget": 2195,
+    "bestSeason": "May - Oct",
+    "tripDays": 10,
+    "heroImage": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 61,
+    "adventureScore": 73,
+    "luxuryScore": 88,
+    "places": [
+      "bosnia-and-herzegovina-landmark"
+    ]
+  },
+  {
+    "id": "bulgaria",
+    "name": "Bulgaria",
+    "continent": "europe",
+    "flag": "🌍",
+    "rating": 4.6,
+    "budget": 1993,
+    "bestSeason": "Sep - Nov",
+    "tripDays": 6,
+    "heroImage": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 84,
+    "adventureScore": 62,
+    "luxuryScore": 79,
+    "places": [
+      "bulgaria-landmark"
+    ]
+  },
+  {
+    "id": "croatia",
+    "name": "Croatia",
+    "continent": "europe",
+    "flag": "🌍",
+    "rating": 4,
+    "budget": 1264,
+    "bestSeason": "Dec - Feb",
+    "tripDays": 6,
+    "heroImage": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 74,
+    "adventureScore": 63,
+    "luxuryScore": 50,
+    "places": [
+      "croatia-landmark"
+    ]
+  },
+  {
+    "id": "czech-republic",
+    "name": "Czech Republic",
+    "continent": "europe",
+    "flag": "🌍",
+    "rating": 4.6,
+    "budget": 2630,
+    "bestSeason": "Dec - Feb",
+    "tripDays": 10,
+    "heroImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 94,
+    "adventureScore": 42,
+    "luxuryScore": 74,
+    "places": [
+      "czech-republic-landmark"
+    ]
+  },
+  {
+    "id": "denmark",
+    "name": "Denmark",
+    "continent": "europe",
+    "flag": "🌍",
+    "rating": 4.6,
+    "budget": 2549,
+    "bestSeason": "Dec - Feb",
+    "tripDays": 9,
+    "heroImage": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 80,
+    "adventureScore": 85,
+    "luxuryScore": 43,
+    "places": [
+      "denmark-landmark"
+    ]
+  },
+  {
+    "id": "estonia",
+    "name": "Estonia",
+    "continent": "europe",
+    "flag": "🌍",
+    "rating": 4,
+    "budget": 1011,
+    "bestSeason": "Sep - Nov",
+    "tripDays": 5,
+    "heroImage": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 79,
+    "adventureScore": 93,
+    "luxuryScore": 70,
+    "places": [
+      "estonia-landmark"
+    ]
+  },
+  {
+    "id": "finland",
+    "name": "Finland",
+    "continent": "europe",
+    "flag": "🌍",
+    "rating": 4.5,
+    "budget": 1022,
+    "bestSeason": "May - Oct",
+    "tripDays": 8,
+    "heroImage": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 80,
+    "adventureScore": 73,
+    "luxuryScore": 71,
+    "places": [
+      "finland-landmark"
+    ]
+  },
+  {
+    "id": "france",
+    "name": "France",
+    "continent": "europe",
+    "flag": "🇫🇷",
+    "rating": 4.3,
+    "budget": 2314,
+    "bestSeason": "Sep - Nov",
+    "tripDays": 5,
+    "heroImage": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1200&q=80",
+    "popularityScore": 72,
+    "adventureScore": 50,
+    "luxuryScore": 80,
+    "places": [
+      "france-landmark"
+    ]
+  },
+  {
+    "id": "germany",
+    "name": "Germany",
+    "continent": "europe",
+    "flag": "🌍",
+    "rating": 4.7,
+    "budget": 1640,
+    "bestSeason": "Dec - Feb",
+    "tripDays": 5,
+    "heroImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 68,
+    "adventureScore": 79,
+    "luxuryScore": 66,
+    "places": [
+      "germany-landmark"
+    ]
+  },
+  {
+    "id": "greece",
+    "name": "Greece",
+    "continent": "europe",
+    "flag": "🌍",
+    "rating": 4.2,
+    "budget": 2621,
+    "bestSeason": "May - Oct",
+    "tripDays": 5,
+    "heroImage": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 76,
+    "adventureScore": 93,
+    "luxuryScore": 78,
+    "places": [
+      "greece-landmark"
+    ]
+  },
+  {
+    "id": "hungary",
+    "name": "Hungary",
+    "continent": "europe",
+    "flag": "🌍",
+    "rating": 4.1,
+    "budget": 1059,
+    "bestSeason": "Nov - Apr",
+    "tripDays": 9,
+    "heroImage": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 69,
+    "adventureScore": 67,
+    "luxuryScore": 74,
+    "places": [
+      "hungary-landmark"
+    ]
+  },
+  {
+    "id": "iceland",
+    "name": "Iceland",
+    "continent": "europe",
+    "flag": "🇮🇸",
+    "rating": 4.7,
+    "budget": 2765,
+    "bestSeason": "Nov - Apr",
+    "tripDays": 8,
+    "heroImage": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1200&q=80",
+    "popularityScore": 68,
+    "adventureScore": 65,
+    "luxuryScore": 47,
+    "places": [
+      "iceland-landmark"
+    ]
+  },
+  {
+    "id": "ireland",
+    "name": "Ireland",
+    "continent": "europe",
+    "flag": "🌍",
+    "rating": 4.6,
+    "budget": 2746,
+    "bestSeason": "Dec - Feb",
+    "tripDays": 9,
+    "heroImage": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 92,
+    "adventureScore": 46,
+    "luxuryScore": 78,
+    "places": [
+      "ireland-landmark"
+    ]
+  },
+  {
+    "id": "italy",
+    "name": "Italy",
+    "continent": "europe",
+    "flag": "🇮🇹",
+    "rating": 4.9,
+    "budget": 2847,
+    "bestSeason": "May - Oct",
+    "tripDays": 7,
+    "heroImage": "https://images.unsplash.com/photo-1529260830199-44552153d122?auto=format&fit=crop&w=1200&q=80",
+    "popularityScore": 74,
+    "adventureScore": 41,
+    "luxuryScore": 93,
+    "places": [
+      "italy-landmark"
+    ]
+  },
+  {
+    "id": "kosovo",
+    "name": "Kosovo",
+    "continent": "europe",
+    "flag": "🌍",
+    "rating": 4.1,
+    "budget": 630,
+    "bestSeason": "Nov - Apr",
+    "tripDays": 10,
+    "heroImage": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 84,
+    "adventureScore": 51,
+    "luxuryScore": 75,
+    "places": [
+      "kosovo-landmark"
+    ]
+  },
+  {
+    "id": "latvia",
+    "name": "Latvia",
+    "continent": "europe",
+    "flag": "🌍",
+    "rating": 4.5,
+    "budget": 1981,
+    "bestSeason": "Sep - Nov",
+    "tripDays": 10,
+    "heroImage": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 62,
+    "adventureScore": 78,
+    "luxuryScore": 51,
+    "places": [
+      "latvia-landmark"
+    ]
+  },
+  {
+    "id": "liechtenstein",
+    "name": "Liechtenstein",
+    "continent": "europe",
+    "flag": "🌍",
+    "rating": 4.8,
+    "budget": 1255,
+    "bestSeason": "Sep - Nov",
+    "tripDays": 10,
+    "heroImage": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 82,
+    "adventureScore": 90,
+    "luxuryScore": 83,
+    "places": [
+      "liechtenstein-landmark"
+    ]
+  },
+  {
+    "id": "lithuania",
+    "name": "Lithuania",
+    "continent": "europe",
+    "flag": "🌍",
+    "rating": 4.7,
+    "budget": 1601,
+    "bestSeason": "May - Oct",
+    "tripDays": 9,
+    "heroImage": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 60,
+    "adventureScore": 79,
+    "luxuryScore": 41,
+    "places": [
+      "lithuania-landmark"
+    ]
+  },
+  {
+    "id": "luxembourg",
+    "name": "Luxembourg",
+    "continent": "europe",
+    "flag": "🌍",
+    "rating": 4.7,
+    "budget": 1326,
+    "bestSeason": "May - Oct",
+    "tripDays": 9,
+    "heroImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 70,
+    "adventureScore": 92,
+    "luxuryScore": 67,
+    "places": [
+      "luxembourg-landmark"
+    ]
+  },
+  {
+    "id": "malta",
+    "name": "Malta",
+    "continent": "europe",
+    "flag": "🌍",
+    "rating": 4.6,
+    "budget": 1828,
+    "bestSeason": "Nov - Apr",
+    "tripDays": 8,
+    "heroImage": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 69,
+    "adventureScore": 85,
+    "luxuryScore": 72,
+    "places": [
+      "malta-landmark"
+    ]
+  },
+  {
+    "id": "moldova",
+    "name": "Moldova",
+    "continent": "europe",
+    "flag": "🌍",
+    "rating": 4.6,
+    "budget": 1129,
+    "bestSeason": "Sep - Nov",
+    "tripDays": 9,
+    "heroImage": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 62,
+    "adventureScore": 94,
+    "luxuryScore": 57,
+    "places": [
+      "moldova-landmark"
+    ]
+  },
+  {
+    "id": "monaco",
+    "name": "Monaco",
+    "continent": "europe",
+    "flag": "🌍",
+    "rating": 4.9,
+    "budget": 2255,
+    "bestSeason": "Sep - Nov",
+    "tripDays": 5,
+    "heroImage": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 81,
+    "adventureScore": 88,
+    "luxuryScore": 92,
+    "places": [
+      "monaco-landmark"
+    ]
+  },
+  {
+    "id": "montenegro",
+    "name": "Montenegro",
+    "continent": "europe",
+    "flag": "🌍",
+    "rating": 4.3,
+    "budget": 1228,
+    "bestSeason": "Sep - Nov",
+    "tripDays": 7,
+    "heroImage": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 69,
+    "adventureScore": 68,
+    "luxuryScore": 46,
+    "places": [
+      "montenegro-landmark"
+    ]
+  },
+  {
+    "id": "netherlands",
+    "name": "Netherlands",
+    "continent": "europe",
+    "flag": "🌍",
+    "rating": 4.7,
+    "budget": 2994,
+    "bestSeason": "Nov - Apr",
+    "tripDays": 8,
+    "heroImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 76,
+    "adventureScore": 90,
+    "luxuryScore": 82,
+    "places": [
+      "netherlands-landmark"
+    ]
+  },
+  {
+    "id": "north-macedonia",
+    "name": "North Macedonia",
+    "continent": "europe",
+    "flag": "🌍",
+    "rating": 4.1,
+    "budget": 1793,
+    "bestSeason": "Dec - Feb",
+    "tripDays": 8,
+    "heroImage": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 79,
+    "adventureScore": 56,
+    "luxuryScore": 62,
+    "places": [
+      "north-macedonia-landmark"
+    ]
+  },
+  {
+    "id": "norway",
+    "name": "Norway",
+    "continent": "europe",
+    "flag": "🇳🇴",
+    "rating": 4.8,
+    "budget": 2500,
+    "bestSeason": "Jun - Sep",
+    "tripDays": 8,
+    "heroImage": "https://images.unsplash.com/photo-1527004013197-933c4bb611b3?auto=format&fit=crop&w=1200&q=80",
+    "popularityScore": 95,
+    "adventureScore": 80,
+    "luxuryScore": 85,
+    "places": [
+      "lofoten-islands"
+    ]
+  },
+  {
+    "id": "poland",
+    "name": "Poland",
+    "continent": "europe",
+    "flag": "🌍",
+    "rating": 4.9,
+    "budget": 1746,
+    "bestSeason": "Dec - Feb",
+    "tripDays": 7,
+    "heroImage": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 90,
+    "adventureScore": 90,
+    "luxuryScore": 63,
+    "places": [
+      "poland-landmark"
+    ]
+  },
+  {
+    "id": "portugal",
+    "name": "Portugal",
+    "continent": "europe",
+    "flag": "🌍",
+    "rating": 4.4,
+    "budget": 1187,
+    "bestSeason": "Nov - Apr",
+    "tripDays": 7,
+    "heroImage": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 75,
+    "adventureScore": 58,
+    "luxuryScore": 59,
+    "places": [
+      "portugal-landmark"
+    ]
+  },
+  {
+    "id": "romania",
+    "name": "Romania",
+    "continent": "europe",
+    "flag": "🌍",
+    "rating": 4.3,
+    "budget": 643,
+    "bestSeason": "May - Oct",
+    "tripDays": 10,
+    "heroImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 62,
+    "adventureScore": 83,
+    "luxuryScore": 59,
+    "places": [
+      "romania-landmark"
+    ]
+  },
+  {
+    "id": "russia",
+    "name": "Russia",
+    "continent": "europe",
+    "flag": "🌍",
+    "rating": 4,
+    "budget": 2161,
+    "bestSeason": "Dec - Feb",
+    "tripDays": 7,
+    "heroImage": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 88,
+    "adventureScore": 82,
+    "luxuryScore": 84,
+    "places": [
+      "russia-landmark"
+    ]
+  },
+  {
+    "id": "san-marino",
+    "name": "San Marino",
+    "continent": "europe",
+    "flag": "🌍",
+    "rating": 4.4,
+    "budget": 1247,
+    "bestSeason": "Sep - Nov",
+    "tripDays": 8,
+    "heroImage": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 92,
+    "adventureScore": 65,
+    "luxuryScore": 94,
+    "places": [
+      "san-marino-landmark"
+    ]
+  },
+  {
+    "id": "serbia",
+    "name": "Serbia",
+    "continent": "europe",
+    "flag": "🌍",
+    "rating": 4.4,
+    "budget": 2873,
+    "bestSeason": "Nov - Apr",
+    "tripDays": 10,
+    "heroImage": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 60,
+    "adventureScore": 82,
+    "luxuryScore": 81,
+    "places": [
+      "serbia-landmark"
+    ]
+  },
+  {
+    "id": "slovakia",
+    "name": "Slovakia",
+    "continent": "europe",
+    "flag": "🌍",
+    "rating": 4.1,
+    "budget": 2610,
+    "bestSeason": "May - Oct",
+    "tripDays": 5,
+    "heroImage": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 65,
+    "adventureScore": 75,
+    "luxuryScore": 93,
+    "places": [
+      "slovakia-landmark"
+    ]
+  },
+  {
+    "id": "slovenia",
+    "name": "Slovenia",
+    "continent": "europe",
+    "flag": "🌍",
+    "rating": 4.1,
+    "budget": 2915,
+    "bestSeason": "Dec - Feb",
+    "tripDays": 9,
+    "heroImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 75,
+    "adventureScore": 42,
+    "luxuryScore": 53,
+    "places": [
+      "slovenia-landmark"
+    ]
+  },
+  {
+    "id": "spain",
+    "name": "Spain",
+    "continent": "europe",
+    "flag": "🌍",
+    "rating": 4.5,
+    "budget": 2633,
+    "bestSeason": "Nov - Apr",
+    "tripDays": 6,
+    "heroImage": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 85,
+    "adventureScore": 81,
+    "luxuryScore": 55,
+    "places": [
+      "spain-landmark"
+    ]
+  },
+  {
+    "id": "sweden",
+    "name": "Sweden",
+    "continent": "europe",
+    "flag": "🌍",
+    "rating": 4.3,
+    "budget": 1260,
+    "bestSeason": "May - Oct",
+    "tripDays": 5,
+    "heroImage": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 90,
+    "adventureScore": 72,
+    "luxuryScore": 78,
+    "places": [
+      "sweden-landmark"
+    ]
+  },
+  {
+    "id": "switzerland",
+    "name": "Switzerland",
+    "continent": "europe",
+    "flag": "🇨🇭",
+    "rating": 4.8,
+    "budget": 2500,
+    "bestSeason": "Jun - Sep",
+    "tripDays": 8,
+    "heroImage": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=80",
+    "popularityScore": 95,
+    "adventureScore": 80,
+    "luxuryScore": 85,
+    "places": [
+      "interlaken"
+    ]
+  },
+  {
+    "id": "ukraine",
+    "name": "Ukraine",
+    "continent": "europe",
+    "flag": "🌍",
+    "rating": 4.7,
+    "budget": 1221,
+    "bestSeason": "Dec - Feb",
+    "tripDays": 10,
+    "heroImage": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 83,
+    "adventureScore": 49,
+    "luxuryScore": 81,
+    "places": [
+      "ukraine-landmark"
+    ]
+  },
+  {
+    "id": "united-kingdom",
+    "name": "United Kingdom",
+    "continent": "europe",
+    "flag": "🇬🇧",
+    "rating": 4.3,
+    "budget": 717,
+    "bestSeason": "Nov - Apr",
+    "tripDays": 10,
+    "heroImage": "https://images.unsplash.com/photo-1513635269975-59663e0ca1ad?auto=format&fit=crop&w=1200&q=80",
+    "popularityScore": 94,
+    "adventureScore": 81,
+    "luxuryScore": 66,
+    "places": [
+      "united-kingdom-landmark"
+    ]
+  },
+  {
+    "id": "vatican-city",
+    "name": "Vatican City",
+    "continent": "europe",
+    "flag": "🌍",
+    "rating": 4.3,
+    "budget": 1817,
+    "bestSeason": "May - Oct",
+    "tripDays": 7,
+    "heroImage": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 63,
+    "adventureScore": 77,
+    "luxuryScore": 90,
+    "places": [
+      "vatican-city-landmark"
+    ]
+  },
+  {
+    "id": "algeria",
+    "name": "Algeria",
+    "continent": "africa",
+    "flag": "🌍",
+    "rating": 4.7,
+    "budget": 1470,
+    "bestSeason": "Nov - Apr",
+    "tripDays": 9,
+    "heroImage": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 90,
+    "adventureScore": 52,
+    "luxuryScore": 79,
+    "places": [
+      "algeria-landmark"
+    ]
+  },
+  {
+    "id": "angola",
+    "name": "Angola",
+    "continent": "africa",
+    "flag": "🌍",
+    "rating": 4.1,
+    "budget": 1981,
+    "bestSeason": "Nov - Apr",
+    "tripDays": 9,
+    "heroImage": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 76,
+    "adventureScore": 55,
+    "luxuryScore": 52,
+    "places": [
+      "angola-landmark"
+    ]
+  },
+  {
+    "id": "benin",
+    "name": "Benin",
+    "continent": "africa",
+    "flag": "🌍",
+    "rating": 4.7,
+    "budget": 2282,
+    "bestSeason": "Nov - Apr",
+    "tripDays": 7,
+    "heroImage": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 90,
+    "adventureScore": 47,
+    "luxuryScore": 81,
+    "places": [
+      "benin-landmark"
+    ]
+  },
+  {
+    "id": "botswana",
+    "name": "Botswana",
+    "continent": "africa",
+    "flag": "🌍",
+    "rating": 4.1,
+    "budget": 1688,
+    "bestSeason": "Sep - Nov",
+    "tripDays": 7,
+    "heroImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 92,
+    "adventureScore": 91,
+    "luxuryScore": 57,
+    "places": [
+      "botswana-landmark"
+    ]
+  },
+  {
+    "id": "burkina-faso",
+    "name": "Burkina Faso",
+    "continent": "africa",
+    "flag": "🌍",
+    "rating": 4.6,
+    "budget": 808,
+    "bestSeason": "May - Oct",
+    "tripDays": 9,
+    "heroImage": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 85,
+    "adventureScore": 51,
+    "luxuryScore": 91,
+    "places": [
+      "burkina-faso-landmark"
+    ]
+  },
+  {
+    "id": "burundi",
+    "name": "Burundi",
+    "continent": "africa",
+    "flag": "🌍",
+    "rating": 4.8,
+    "budget": 2065,
+    "bestSeason": "Nov - Apr",
+    "tripDays": 7,
+    "heroImage": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 72,
+    "adventureScore": 46,
+    "luxuryScore": 54,
+    "places": [
+      "burundi-landmark"
+    ]
+  },
+  {
+    "id": "cabo-verde",
+    "name": "Cabo Verde",
+    "continent": "africa",
+    "flag": "🌍",
+    "rating": 4.3,
+    "budget": 2974,
+    "bestSeason": "Nov - Apr",
+    "tripDays": 10,
+    "heroImage": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 63,
+    "adventureScore": 77,
+    "luxuryScore": 80,
+    "places": [
+      "cabo-verde-landmark"
+    ]
+  },
+  {
+    "id": "cameroon",
+    "name": "Cameroon",
+    "continent": "africa",
+    "flag": "🌍",
+    "rating": 4.1,
+    "budget": 1180,
+    "bestSeason": "Sep - Nov",
+    "tripDays": 6,
+    "heroImage": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 63,
+    "adventureScore": 68,
+    "luxuryScore": 50,
+    "places": [
+      "cameroon-landmark"
+    ]
+  },
+  {
+    "id": "central-african-republic",
+    "name": "Central African Republic",
+    "continent": "africa",
+    "flag": "🌍",
+    "rating": 4.5,
+    "budget": 715,
+    "bestSeason": "Dec - Feb",
+    "tripDays": 7,
+    "heroImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 89,
+    "adventureScore": 69,
+    "luxuryScore": 93,
+    "places": [
+      "central-african-republic-landmark"
+    ]
+  },
+  {
+    "id": "chad",
+    "name": "Chad",
+    "continent": "africa",
+    "flag": "🌍",
+    "rating": 4.6,
+    "budget": 604,
+    "bestSeason": "May - Oct",
+    "tripDays": 10,
+    "heroImage": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 72,
+    "adventureScore": 52,
+    "luxuryScore": 71,
+    "places": [
+      "chad-landmark"
+    ]
+  },
+  {
+    "id": "comoros",
+    "name": "Comoros",
+    "continent": "africa",
+    "flag": "🌍",
+    "rating": 4.7,
+    "budget": 2149,
+    "bestSeason": "Dec - Feb",
+    "tripDays": 10,
+    "heroImage": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 92,
+    "adventureScore": 62,
+    "luxuryScore": 93,
+    "places": [
+      "comoros-landmark"
+    ]
+  },
+  {
+    "id": "dr-congo",
+    "name": "DR Congo",
+    "continent": "africa",
+    "flag": "🌍",
+    "rating": 4.5,
+    "budget": 2617,
+    "bestSeason": "Sep - Nov",
+    "tripDays": 9,
+    "heroImage": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 74,
+    "adventureScore": 48,
+    "luxuryScore": 52,
+    "places": [
+      "dr-congo-landmark"
+    ]
+  },
+  {
+    "id": "republic-of-the-congo",
+    "name": "Republic of the Congo",
+    "continent": "africa",
+    "flag": "🌍",
+    "rating": 4.8,
+    "budget": 2568,
+    "bestSeason": "Sep - Nov",
+    "tripDays": 6,
+    "heroImage": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 62,
+    "adventureScore": 59,
+    "luxuryScore": 79,
+    "places": [
+      "republic-of-the-congo-landmark"
+    ]
+  },
+  {
+    "id": "cote-d-ivoire",
+    "name": "Cote d'Ivoire",
+    "continent": "africa",
+    "flag": "🌍",
+    "rating": 4.4,
+    "budget": 988,
+    "bestSeason": "Nov - Apr",
+    "tripDays": 10,
+    "heroImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 72,
+    "adventureScore": 58,
+    "luxuryScore": 90,
+    "places": [
+      "cote-d-ivoire-landmark"
+    ]
+  },
+  {
+    "id": "djibouti",
+    "name": "Djibouti",
+    "continent": "africa",
+    "flag": "🌍",
+    "rating": 4.4,
+    "budget": 1073,
+    "bestSeason": "Dec - Feb",
+    "tripDays": 9,
+    "heroImage": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 62,
+    "adventureScore": 88,
+    "luxuryScore": 50,
+    "places": [
+      "djibouti-landmark"
+    ]
+  },
+  {
+    "id": "egypt",
+    "name": "Egypt",
+    "continent": "africa",
+    "flag": "🇪🇬",
+    "rating": 4.2,
+    "budget": 1452,
+    "bestSeason": "Dec - Feb",
+    "tripDays": 10,
+    "heroImage": "https://images.unsplash.com/photo-1503177119275-0aa32b31d468?auto=format&fit=crop&w=1200&q=80",
+    "popularityScore": 90,
+    "adventureScore": 40,
+    "luxuryScore": 76,
+    "places": [
+      "egypt-landmark"
+    ]
+  },
+  {
+    "id": "equatorial-guinea",
+    "name": "Equatorial Guinea",
+    "continent": "africa",
+    "flag": "🌍",
+    "rating": 4.8,
+    "budget": 2033,
+    "bestSeason": "Dec - Feb",
+    "tripDays": 5,
+    "heroImage": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 86,
+    "adventureScore": 94,
+    "luxuryScore": 92,
+    "places": [
+      "equatorial-guinea-landmark"
+    ]
+  },
+  {
+    "id": "eritrea",
+    "name": "Eritrea",
+    "continent": "africa",
+    "flag": "🌍",
+    "rating": 4.9,
+    "budget": 648,
+    "bestSeason": "Dec - Feb",
+    "tripDays": 10,
+    "heroImage": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 73,
+    "adventureScore": 84,
+    "luxuryScore": 80,
+    "places": [
+      "eritrea-landmark"
+    ]
+  },
+  {
+    "id": "eswatini",
+    "name": "Eswatini",
+    "continent": "africa",
+    "flag": "🌍",
+    "rating": 4.6,
+    "budget": 2883,
+    "bestSeason": "May - Oct",
+    "tripDays": 6,
+    "heroImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 71,
+    "adventureScore": 45,
+    "luxuryScore": 43,
+    "places": [
+      "eswatini-landmark"
+    ]
+  },
+  {
+    "id": "ethiopia",
+    "name": "Ethiopia",
+    "continent": "africa",
+    "flag": "🌍",
+    "rating": 4.7,
+    "budget": 2909,
+    "bestSeason": "Dec - Feb",
+    "tripDays": 7,
+    "heroImage": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 66,
+    "adventureScore": 61,
+    "luxuryScore": 85,
+    "places": [
+      "ethiopia-landmark"
+    ]
+  },
+  {
+    "id": "gabon",
+    "name": "Gabon",
+    "continent": "africa",
+    "flag": "🌍",
+    "rating": 4.5,
+    "budget": 613,
+    "bestSeason": "May - Oct",
+    "tripDays": 8,
+    "heroImage": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 76,
+    "adventureScore": 72,
+    "luxuryScore": 50,
+    "places": [
+      "gabon-landmark"
+    ]
+  },
+  {
+    "id": "gambia",
+    "name": "Gambia",
+    "continent": "africa",
+    "flag": "🌍",
+    "rating": 4.1,
+    "budget": 964,
+    "bestSeason": "May - Oct",
+    "tripDays": 8,
+    "heroImage": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 60,
+    "adventureScore": 48,
+    "luxuryScore": 90,
+    "places": [
+      "gambia-landmark"
+    ]
+  },
+  {
+    "id": "ghana",
+    "name": "Ghana",
+    "continent": "africa",
+    "flag": "🌍",
+    "rating": 4.7,
+    "budget": 2546,
+    "bestSeason": "Nov - Apr",
+    "tripDays": 8,
+    "heroImage": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 74,
+    "adventureScore": 42,
+    "luxuryScore": 91,
+    "places": [
+      "ghana-landmark"
+    ]
+  },
+  {
+    "id": "guinea",
+    "name": "Guinea",
+    "continent": "africa",
+    "flag": "🌍",
+    "rating": 4.5,
+    "budget": 2279,
+    "bestSeason": "Dec - Feb",
+    "tripDays": 10,
+    "heroImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 61,
+    "adventureScore": 48,
+    "luxuryScore": 74,
+    "places": [
+      "guinea-landmark"
+    ]
+  },
+  {
+    "id": "guinea-bissau",
+    "name": "Guinea-Bissau",
+    "continent": "africa",
+    "flag": "🌍",
+    "rating": 4.2,
+    "budget": 2119,
+    "bestSeason": "May - Oct",
+    "tripDays": 7,
+    "heroImage": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 88,
+    "adventureScore": 70,
+    "luxuryScore": 55,
+    "places": [
+      "guinea-bissau-landmark"
+    ]
+  },
+  {
+    "id": "kenya",
+    "name": "Kenya",
+    "continent": "africa",
+    "flag": "🇰🇪",
+    "rating": 4.7,
+    "budget": 2903,
+    "bestSeason": "May - Oct",
+    "tripDays": 10,
+    "heroImage": "https://images.unsplash.com/photo-1489392191049-fc10c97e64b6?auto=format&fit=crop&w=1200&q=80",
+    "popularityScore": 81,
+    "adventureScore": 73,
+    "luxuryScore": 70,
+    "places": [
+      "kenya-landmark"
+    ]
+  },
+  {
+    "id": "lesotho",
+    "name": "Lesotho",
+    "continent": "africa",
+    "flag": "🌍",
+    "rating": 4.4,
+    "budget": 1079,
+    "bestSeason": "May - Oct",
+    "tripDays": 5,
+    "heroImage": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 63,
+    "adventureScore": 42,
+    "luxuryScore": 74,
+    "places": [
+      "lesotho-landmark"
+    ]
+  },
+  {
+    "id": "liberia",
+    "name": "Liberia",
+    "continent": "africa",
+    "flag": "🌍",
+    "rating": 4.5,
+    "budget": 696,
+    "bestSeason": "Nov - Apr",
+    "tripDays": 6,
+    "heroImage": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 61,
+    "adventureScore": 53,
+    "luxuryScore": 72,
+    "places": [
+      "liberia-landmark"
+    ]
+  },
+  {
+    "id": "libya",
+    "name": "Libya",
+    "continent": "africa",
+    "flag": "🌍",
+    "rating": 4.8,
+    "budget": 2574,
+    "bestSeason": "Nov - Apr",
+    "tripDays": 6,
+    "heroImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 63,
+    "adventureScore": 70,
+    "luxuryScore": 53,
+    "places": [
+      "libya-landmark"
+    ]
+  },
+  {
+    "id": "madagascar",
+    "name": "Madagascar",
+    "continent": "africa",
+    "flag": "🌍",
+    "rating": 4.6,
+    "budget": 2483,
+    "bestSeason": "Dec - Feb",
+    "tripDays": 6,
+    "heroImage": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 64,
+    "adventureScore": 80,
+    "luxuryScore": 85,
+    "places": [
+      "madagascar-landmark"
+    ]
+  },
+  {
+    "id": "malawi",
+    "name": "Malawi",
+    "continent": "africa",
+    "flag": "🌍",
+    "rating": 4.8,
+    "budget": 2152,
+    "bestSeason": "Sep - Nov",
+    "tripDays": 10,
+    "heroImage": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 85,
+    "adventureScore": 79,
+    "luxuryScore": 63,
+    "places": [
+      "malawi-landmark"
+    ]
+  },
+  {
+    "id": "mali",
+    "name": "Mali",
+    "continent": "africa",
+    "flag": "🌍",
+    "rating": 4,
+    "budget": 2468,
+    "bestSeason": "May - Oct",
+    "tripDays": 8,
+    "heroImage": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 82,
+    "adventureScore": 56,
+    "luxuryScore": 75,
+    "places": [
+      "mali-landmark"
+    ]
+  },
+  {
+    "id": "mauritania",
+    "name": "Mauritania",
+    "continent": "africa",
+    "flag": "🌍",
+    "rating": 4.2,
+    "budget": 1114,
+    "bestSeason": "Nov - Apr",
+    "tripDays": 8,
+    "heroImage": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 68,
+    "adventureScore": 64,
+    "luxuryScore": 80,
+    "places": [
+      "mauritania-landmark"
+    ]
+  },
+  {
+    "id": "mauritius",
+    "name": "Mauritius",
+    "continent": "africa",
+    "flag": "🌍",
+    "rating": 4.3,
+    "budget": 1880,
+    "bestSeason": "Dec - Feb",
+    "tripDays": 10,
+    "heroImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 91,
+    "adventureScore": 52,
+    "luxuryScore": 50,
+    "places": [
+      "mauritius-landmark"
+    ]
+  },
+  {
+    "id": "morocco",
+    "name": "Morocco",
+    "continent": "africa",
+    "flag": "🌍",
+    "rating": 4.6,
+    "budget": 2126,
+    "bestSeason": "Sep - Nov",
+    "tripDays": 9,
+    "heroImage": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 84,
+    "adventureScore": 53,
+    "luxuryScore": 69,
+    "places": [
+      "morocco-landmark"
+    ]
+  },
+  {
+    "id": "mozambique",
+    "name": "Mozambique",
+    "continent": "africa",
+    "flag": "🌍",
+    "rating": 4.8,
+    "budget": 1930,
+    "bestSeason": "May - Oct",
+    "tripDays": 9,
+    "heroImage": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 83,
+    "adventureScore": 91,
+    "luxuryScore": 65,
+    "places": [
+      "mozambique-landmark"
+    ]
+  },
+  {
+    "id": "namibia",
+    "name": "Namibia",
+    "continent": "africa",
+    "flag": "🌍",
+    "rating": 4.9,
+    "budget": 1586,
+    "bestSeason": "Dec - Feb",
+    "tripDays": 8,
+    "heroImage": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 79,
+    "adventureScore": 85,
+    "luxuryScore": 45,
+    "places": [
+      "namibia-landmark"
+    ]
+  },
+  {
+    "id": "niger",
+    "name": "Niger",
+    "continent": "africa",
+    "flag": "🌍",
+    "rating": 4.8,
+    "budget": 1531,
+    "bestSeason": "Dec - Feb",
+    "tripDays": 9,
+    "heroImage": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 80,
+    "adventureScore": 91,
+    "luxuryScore": 86,
+    "places": [
+      "niger-landmark"
+    ]
+  },
+  {
+    "id": "nigeria",
+    "name": "Nigeria",
+    "continent": "africa",
+    "flag": "🌍",
+    "rating": 4.5,
+    "budget": 1092,
+    "bestSeason": "Dec - Feb",
+    "tripDays": 9,
+    "heroImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 87,
+    "adventureScore": 49,
+    "luxuryScore": 67,
+    "places": [
+      "nigeria-landmark"
+    ]
+  },
+  {
+    "id": "rwanda",
+    "name": "Rwanda",
+    "continent": "africa",
+    "flag": "🌍",
+    "rating": 4.6,
+    "budget": 2147,
+    "bestSeason": "Dec - Feb",
+    "tripDays": 7,
+    "heroImage": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 73,
+    "adventureScore": 71,
+    "luxuryScore": 87,
+    "places": [
+      "rwanda-landmark"
+    ]
+  },
+  {
+    "id": "sao-tome-and-principe",
+    "name": "Sao Tome and Principe",
+    "continent": "africa",
+    "flag": "🌍",
+    "rating": 4.5,
+    "budget": 2233,
+    "bestSeason": "Nov - Apr",
+    "tripDays": 7,
+    "heroImage": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 62,
+    "adventureScore": 67,
+    "luxuryScore": 59,
+    "places": [
+      "sao-tome-and-principe-landmark"
+    ]
+  },
+  {
+    "id": "senegal",
+    "name": "Senegal",
+    "continent": "africa",
+    "flag": "🌍",
+    "rating": 4.3,
+    "budget": 900,
+    "bestSeason": "Dec - Feb",
+    "tripDays": 10,
+    "heroImage": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 86,
+    "adventureScore": 65,
+    "luxuryScore": 50,
+    "places": [
+      "senegal-landmark"
+    ]
+  },
+  {
+    "id": "seychelles",
+    "name": "Seychelles",
+    "continent": "africa",
+    "flag": "🌍",
+    "rating": 4.8,
+    "budget": 2418,
+    "bestSeason": "Dec - Feb",
+    "tripDays": 9,
+    "heroImage": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 79,
+    "adventureScore": 52,
+    "luxuryScore": 46,
+    "places": [
+      "seychelles-landmark"
+    ]
+  },
+  {
+    "id": "sierra-leone",
+    "name": "Sierra Leone",
+    "continent": "africa",
+    "flag": "🌍",
+    "rating": 4.1,
+    "budget": 2672,
+    "bestSeason": "Sep - Nov",
+    "tripDays": 10,
+    "heroImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 73,
+    "adventureScore": 63,
+    "luxuryScore": 62,
+    "places": [
+      "sierra-leone-landmark"
+    ]
+  },
+  {
+    "id": "somalia",
+    "name": "Somalia",
+    "continent": "africa",
+    "flag": "🌍",
+    "rating": 4.2,
+    "budget": 2815,
+    "bestSeason": "Sep - Nov",
+    "tripDays": 5,
+    "heroImage": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 60,
+    "adventureScore": 86,
+    "luxuryScore": 41,
+    "places": [
+      "somalia-landmark"
+    ]
+  },
+  {
+    "id": "south-africa",
+    "name": "South Africa",
+    "continent": "africa",
+    "flag": "🇿🇦",
+    "rating": 4.6,
+    "budget": 1544,
+    "bestSeason": "Dec - Feb",
+    "tripDays": 5,
+    "heroImage": "https://images.unsplash.com/photo-1580618672591-eb180b1a973f?auto=format&fit=crop&w=1200&q=80",
+    "popularityScore": 70,
+    "adventureScore": 65,
+    "luxuryScore": 70,
+    "places": [
+      "south-africa-landmark"
+    ]
+  },
+  {
+    "id": "south-sudan",
+    "name": "South Sudan",
+    "continent": "africa",
+    "flag": "🌍",
+    "rating": 4.6,
+    "budget": 1992,
+    "bestSeason": "May - Oct",
+    "tripDays": 10,
+    "heroImage": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 62,
+    "adventureScore": 46,
+    "luxuryScore": 71,
+    "places": [
+      "south-sudan-landmark"
+    ]
+  },
+  {
+    "id": "sudan",
+    "name": "Sudan",
+    "continent": "africa",
+    "flag": "🌍",
+    "rating": 4.4,
+    "budget": 1121,
+    "bestSeason": "May - Oct",
+    "tripDays": 6,
+    "heroImage": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 61,
+    "adventureScore": 47,
+    "luxuryScore": 88,
+    "places": [
+      "sudan-landmark"
+    ]
+  },
+  {
+    "id": "tanzania",
+    "name": "Tanzania",
+    "continent": "africa",
+    "flag": "🌍",
+    "rating": 4,
+    "budget": 653,
+    "bestSeason": "Nov - Apr",
+    "tripDays": 9,
+    "heroImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 86,
+    "adventureScore": 57,
+    "luxuryScore": 52,
+    "places": [
+      "tanzania-landmark"
+    ]
+  },
+  {
+    "id": "togo",
+    "name": "Togo",
+    "continent": "africa",
+    "flag": "🌍",
+    "rating": 4.9,
+    "budget": 825,
+    "bestSeason": "Dec - Feb",
+    "tripDays": 6,
+    "heroImage": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 73,
+    "adventureScore": 75,
+    "luxuryScore": 70,
+    "places": [
+      "togo-landmark"
+    ]
+  },
+  {
+    "id": "tunisia",
+    "name": "Tunisia",
+    "continent": "africa",
+    "flag": "🌍",
+    "rating": 4.1,
+    "budget": 2202,
+    "bestSeason": "May - Oct",
+    "tripDays": 9,
+    "heroImage": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 78,
+    "adventureScore": 77,
+    "luxuryScore": 57,
+    "places": [
+      "tunisia-landmark"
+    ]
+  },
+  {
+    "id": "uganda",
+    "name": "Uganda",
+    "continent": "africa",
+    "flag": "🌍",
+    "rating": 4.6,
+    "budget": 2303,
+    "bestSeason": "Dec - Feb",
+    "tripDays": 10,
+    "heroImage": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 92,
+    "adventureScore": 41,
+    "luxuryScore": 51,
+    "places": [
+      "uganda-landmark"
+    ]
+  },
+  {
+    "id": "zambia",
+    "name": "Zambia",
+    "continent": "africa",
+    "flag": "🌍",
+    "rating": 4.6,
+    "budget": 2669,
+    "bestSeason": "Sep - Nov",
+    "tripDays": 9,
+    "heroImage": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 72,
+    "adventureScore": 41,
+    "luxuryScore": 72,
+    "places": [
+      "zambia-landmark"
+    ]
+  },
+  {
+    "id": "zimbabwe",
+    "name": "Zimbabwe",
+    "continent": "africa",
+    "flag": "🌍",
+    "rating": 4.3,
+    "budget": 704,
+    "bestSeason": "Nov - Apr",
+    "tripDays": 8,
+    "heroImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 80,
+    "adventureScore": 88,
+    "luxuryScore": 74,
+    "places": [
+      "zimbabwe-landmark"
+    ]
+  },
+  {
+    "id": "antigua-and-barbuda",
+    "name": "Antigua and Barbuda",
+    "continent": "north-america",
+    "flag": "🌍",
+    "rating": 4.3,
+    "budget": 2369,
+    "bestSeason": "Nov - Apr",
+    "tripDays": 10,
+    "heroImage": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 65,
+    "adventureScore": 55,
+    "luxuryScore": 75,
+    "places": [
+      "antigua-and-barbuda-landmark"
+    ]
+  },
+  {
+    "id": "bahamas",
+    "name": "Bahamas",
+    "continent": "north-america",
+    "flag": "🌍",
+    "rating": 4.2,
+    "budget": 2033,
+    "bestSeason": "Nov - Apr",
+    "tripDays": 7,
+    "heroImage": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 68,
+    "adventureScore": 92,
+    "luxuryScore": 81,
+    "places": [
+      "bahamas-landmark"
+    ]
+  },
+  {
+    "id": "barbados",
+    "name": "Barbados",
+    "continent": "north-america",
+    "flag": "🌍",
+    "rating": 4.2,
+    "budget": 1619,
+    "bestSeason": "Dec - Feb",
+    "tripDays": 9,
+    "heroImage": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 84,
+    "adventureScore": 46,
+    "luxuryScore": 91,
+    "places": [
+      "barbados-landmark"
+    ]
+  },
+  {
+    "id": "belize",
+    "name": "Belize",
+    "continent": "north-america",
+    "flag": "🌍",
+    "rating": 4.8,
+    "budget": 1695,
+    "bestSeason": "Nov - Apr",
+    "tripDays": 9,
+    "heroImage": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 68,
+    "adventureScore": 88,
+    "luxuryScore": 78,
+    "places": [
+      "belize-landmark"
+    ]
+  },
+  {
+    "id": "canada",
+    "name": "Canada",
+    "continent": "north-america",
+    "flag": "🇨🇦",
+    "rating": 4,
+    "budget": 1758,
+    "bestSeason": "Nov - Apr",
+    "tripDays": 8,
+    "heroImage": "https://images.unsplash.com/photo-1507608869274-d3177c8bb4c7?auto=format&fit=crop&w=1200&q=80",
+    "popularityScore": 60,
+    "adventureScore": 93,
+    "luxuryScore": 69,
+    "places": [
+      "canada-landmark"
+    ]
+  },
+  {
+    "id": "costa-rica",
+    "name": "Costa Rica",
+    "continent": "north-america",
+    "flag": "🇨🇷",
+    "rating": 4.4,
+    "budget": 1017,
+    "bestSeason": "Dec - Feb",
+    "tripDays": 10,
+    "heroImage": "https://images.unsplash.com/photo-1534430480872-3498386e7a08?auto=format&fit=crop&w=1200&q=80",
+    "popularityScore": 63,
+    "adventureScore": 59,
+    "luxuryScore": 58,
+    "places": [
+      "costa-rica-landmark"
+    ]
+  },
+  {
+    "id": "cuba",
+    "name": "Cuba",
+    "continent": "north-america",
+    "flag": "🌍",
+    "rating": 4.8,
+    "budget": 1760,
+    "bestSeason": "May - Oct",
+    "tripDays": 10,
+    "heroImage": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 65,
+    "adventureScore": 85,
+    "luxuryScore": 54,
+    "places": [
+      "cuba-landmark"
+    ]
+  },
+  {
+    "id": "dominica",
+    "name": "Dominica",
+    "continent": "north-america",
+    "flag": "🌍",
+    "rating": 4,
+    "budget": 1645,
+    "bestSeason": "Dec - Feb",
+    "tripDays": 5,
+    "heroImage": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 93,
+    "adventureScore": 93,
+    "luxuryScore": 54,
+    "places": [
+      "dominica-landmark"
+    ]
+  },
+  {
+    "id": "dominican-republic",
+    "name": "Dominican Republic",
+    "continent": "north-america",
+    "flag": "🌍",
+    "rating": 4.4,
+    "budget": 971,
+    "bestSeason": "Sep - Nov",
+    "tripDays": 9,
+    "heroImage": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 69,
+    "adventureScore": 60,
+    "luxuryScore": 47,
+    "places": [
+      "dominican-republic-landmark"
+    ]
+  },
+  {
+    "id": "el-salvador",
+    "name": "El Salvador",
+    "continent": "north-america",
+    "flag": "🌍",
+    "rating": 4.8,
+    "budget": 2986,
+    "bestSeason": "Nov - Apr",
+    "tripDays": 6,
+    "heroImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 75,
+    "adventureScore": 88,
+    "luxuryScore": 61,
+    "places": [
+      "el-salvador-landmark"
+    ]
+  },
+  {
+    "id": "grenada",
+    "name": "Grenada",
+    "continent": "north-america",
+    "flag": "🌍",
+    "rating": 4.7,
+    "budget": 2821,
+    "bestSeason": "Sep - Nov",
+    "tripDays": 10,
+    "heroImage": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 94,
+    "adventureScore": 56,
+    "luxuryScore": 54,
+    "places": [
+      "grenada-landmark"
+    ]
+  },
+  {
+    "id": "guatemala",
+    "name": "Guatemala",
+    "continent": "north-america",
+    "flag": "🌍",
+    "rating": 4.4,
+    "budget": 2069,
+    "bestSeason": "Sep - Nov",
+    "tripDays": 8,
+    "heroImage": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 77,
+    "adventureScore": 75,
+    "luxuryScore": 49,
+    "places": [
+      "guatemala-landmark"
+    ]
+  },
+  {
+    "id": "haiti",
+    "name": "Haiti",
+    "continent": "north-america",
+    "flag": "🌍",
+    "rating": 4.8,
+    "budget": 1116,
+    "bestSeason": "May - Oct",
+    "tripDays": 6,
+    "heroImage": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 78,
+    "adventureScore": 92,
+    "luxuryScore": 85,
+    "places": [
+      "haiti-landmark"
+    ]
+  },
+  {
+    "id": "honduras",
+    "name": "Honduras",
+    "continent": "north-america",
+    "flag": "🌍",
+    "rating": 4.1,
+    "budget": 1897,
+    "bestSeason": "Nov - Apr",
+    "tripDays": 10,
+    "heroImage": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 76,
+    "adventureScore": 67,
+    "luxuryScore": 67,
+    "places": [
+      "honduras-landmark"
+    ]
+  },
+  {
+    "id": "jamaica",
+    "name": "Jamaica",
+    "continent": "north-america",
+    "flag": "🌍",
+    "rating": 4.7,
+    "budget": 1777,
+    "bestSeason": "Dec - Feb",
+    "tripDays": 10,
+    "heroImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 91,
+    "adventureScore": 92,
+    "luxuryScore": 62,
+    "places": [
+      "jamaica-landmark"
+    ]
+  },
+  {
+    "id": "mexico",
+    "name": "Mexico",
+    "continent": "north-america",
+    "flag": "🇲🇽",
+    "rating": 4.2,
+    "budget": 2349,
+    "bestSeason": "May - Oct",
+    "tripDays": 10,
+    "heroImage": "https://images.unsplash.com/photo-1512813583145-baaa340ef29f?auto=format&fit=crop&w=1200&q=80",
+    "popularityScore": 61,
+    "adventureScore": 94,
+    "luxuryScore": 45,
+    "places": [
+      "mexico-landmark"
+    ]
+  },
+  {
+    "id": "nicaragua",
+    "name": "Nicaragua",
+    "continent": "north-america",
+    "flag": "🌍",
+    "rating": 4.7,
+    "budget": 694,
+    "bestSeason": "Nov - Apr",
+    "tripDays": 5,
+    "heroImage": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 84,
+    "adventureScore": 81,
+    "luxuryScore": 56,
+    "places": [
+      "nicaragua-landmark"
+    ]
+  },
+  {
+    "id": "panama",
+    "name": "Panama",
+    "continent": "north-america",
+    "flag": "🌍",
+    "rating": 4.2,
+    "budget": 2757,
+    "bestSeason": "Nov - Apr",
+    "tripDays": 8,
+    "heroImage": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 87,
+    "adventureScore": 57,
+    "luxuryScore": 58,
+    "places": [
+      "panama-landmark"
+    ]
+  },
+  {
+    "id": "saint-kitts-and-nevis",
+    "name": "Saint Kitts and Nevis",
+    "continent": "north-america",
+    "flag": "🌍",
+    "rating": 4.5,
+    "budget": 2244,
+    "bestSeason": "Sep - Nov",
+    "tripDays": 9,
+    "heroImage": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 79,
+    "adventureScore": 84,
+    "luxuryScore": 73,
+    "places": [
+      "saint-kitts-and-nevis-landmark"
+    ]
+  },
+  {
+    "id": "saint-lucia",
+    "name": "Saint Lucia",
+    "continent": "north-america",
+    "flag": "🌍",
+    "rating": 4.6,
+    "budget": 2335,
+    "bestSeason": "May - Oct",
+    "tripDays": 7,
+    "heroImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 88,
+    "adventureScore": 65,
+    "luxuryScore": 71,
+    "places": [
+      "saint-lucia-landmark"
+    ]
+  },
+  {
+    "id": "saint-vincent-and-the-grenadines",
+    "name": "Saint Vincent and the Grenadines",
+    "continent": "north-america",
+    "flag": "🌍",
+    "rating": 4.9,
+    "budget": 2570,
+    "bestSeason": "Dec - Feb",
+    "tripDays": 10,
+    "heroImage": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 70,
+    "adventureScore": 93,
+    "luxuryScore": 91,
+    "places": [
+      "saint-vincent-and-the-grenadines-landmark"
+    ]
+  },
+  {
+    "id": "trinidad-and-tobago",
+    "name": "Trinidad and Tobago",
+    "continent": "north-america",
+    "flag": "🌍",
+    "rating": 4.4,
+    "budget": 2803,
+    "bestSeason": "May - Oct",
+    "tripDays": 6,
+    "heroImage": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 78,
+    "adventureScore": 83,
+    "luxuryScore": 77,
+    "places": [
+      "trinidad-and-tobago-landmark"
+    ]
+  },
+  {
+    "id": "united-states",
+    "name": "United States",
+    "continent": "north-america",
+    "flag": "🇺🇸",
+    "rating": 4.1,
+    "budget": 781,
+    "bestSeason": "Dec - Feb",
+    "tripDays": 8,
+    "heroImage": "https://images.unsplash.com/photo-1501594907352-04cda38ebc29?auto=format&fit=crop&w=1200&q=80",
+    "popularityScore": 82,
+    "adventureScore": 65,
+    "luxuryScore": 48,
+    "places": [
+      "united-states-landmark"
+    ]
+  },
+  {
+    "id": "argentina",
+    "name": "Argentina",
+    "continent": "south-america",
+    "flag": "🇦🇷",
+    "rating": 4.7,
+    "budget": 1343,
+    "bestSeason": "May - Oct",
+    "tripDays": 8,
+    "heroImage": "https://images.unsplash.com/photo-1589909202802-8f4aadce1849?auto=format&fit=crop&w=1200&q=80",
+    "popularityScore": 81,
+    "adventureScore": 67,
+    "luxuryScore": 81,
+    "places": [
+      "argentina-landmark"
+    ]
+  },
+  {
+    "id": "bolivia",
+    "name": "Bolivia",
+    "continent": "south-america",
+    "flag": "🌍",
+    "rating": 4.1,
+    "budget": 792,
+    "bestSeason": "Nov - Apr",
+    "tripDays": 5,
+    "heroImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 89,
+    "adventureScore": 72,
+    "luxuryScore": 83,
+    "places": [
+      "bolivia-landmark"
+    ]
+  },
+  {
+    "id": "brazil",
+    "name": "Brazil",
+    "continent": "south-america",
+    "flag": "🇧🇷",
+    "rating": 4.4,
+    "budget": 2493,
+    "bestSeason": "Nov - Apr",
+    "tripDays": 5,
+    "heroImage": "https://images.unsplash.com/photo-1483729558449-99ef09a8c325?auto=format&fit=crop&w=1200&q=80",
+    "popularityScore": 86,
+    "adventureScore": 57,
+    "luxuryScore": 60,
+    "places": [
+      "brazil-landmark"
+    ]
+  },
+  {
+    "id": "chile",
+    "name": "Chile",
+    "continent": "south-america",
+    "flag": "🌍",
+    "rating": 4.8,
+    "budget": 1357,
+    "bestSeason": "Dec - Feb",
+    "tripDays": 8,
+    "heroImage": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 62,
+    "adventureScore": 44,
+    "luxuryScore": 86,
+    "places": [
+      "chile-landmark"
+    ]
+  },
+  {
+    "id": "colombia",
+    "name": "Colombia",
+    "continent": "south-america",
+    "flag": "🌍",
+    "rating": 4.1,
+    "budget": 1300,
+    "bestSeason": "Nov - Apr",
+    "tripDays": 8,
+    "heroImage": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 71,
+    "adventureScore": 90,
+    "luxuryScore": 72,
+    "places": [
+      "colombia-landmark"
+    ]
+  },
+  {
+    "id": "ecuador",
+    "name": "Ecuador",
+    "continent": "south-america",
+    "flag": "🌍",
+    "rating": 4.2,
+    "budget": 1165,
+    "bestSeason": "May - Oct",
+    "tripDays": 10,
+    "heroImage": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 74,
+    "adventureScore": 78,
+    "luxuryScore": 91,
+    "places": [
+      "ecuador-landmark"
+    ]
+  },
+  {
+    "id": "guyana",
+    "name": "Guyana",
+    "continent": "south-america",
+    "flag": "🌍",
+    "rating": 4.4,
+    "budget": 2506,
+    "bestSeason": "Dec - Feb",
+    "tripDays": 5,
+    "heroImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 81,
+    "adventureScore": 56,
+    "luxuryScore": 60,
+    "places": [
+      "guyana-landmark"
+    ]
+  },
+  {
+    "id": "paraguay",
+    "name": "Paraguay",
+    "continent": "south-america",
+    "flag": "🌍",
+    "rating": 4.5,
+    "budget": 1706,
+    "bestSeason": "Sep - Nov",
+    "tripDays": 8,
+    "heroImage": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 87,
+    "adventureScore": 49,
+    "luxuryScore": 46,
+    "places": [
+      "paraguay-landmark"
+    ]
+  },
+  {
+    "id": "peru",
+    "name": "Peru",
+    "continent": "south-america",
+    "flag": "🇵🇪",
+    "rating": 4.1,
+    "budget": 2218,
+    "bestSeason": "Sep - Nov",
+    "tripDays": 8,
+    "heroImage": "https://images.unsplash.com/photo-1526392060635-9d6019884377?auto=format&fit=crop&w=1200&q=80",
+    "popularityScore": 94,
+    "adventureScore": 55,
+    "luxuryScore": 90,
+    "places": [
+      "peru-landmark"
+    ]
+  },
+  {
+    "id": "suriname",
+    "name": "Suriname",
+    "continent": "south-america",
+    "flag": "🌍",
+    "rating": 4.8,
+    "budget": 1047,
+    "bestSeason": "Dec - Feb",
+    "tripDays": 9,
+    "heroImage": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 86,
+    "adventureScore": 77,
+    "luxuryScore": 90,
+    "places": [
+      "suriname-landmark"
+    ]
+  },
+  {
+    "id": "uruguay",
+    "name": "Uruguay",
+    "continent": "south-america",
+    "flag": "🌍",
+    "rating": 4,
+    "budget": 2507,
+    "bestSeason": "Sep - Nov",
+    "tripDays": 5,
+    "heroImage": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 67,
+    "adventureScore": 58,
+    "luxuryScore": 51,
+    "places": [
+      "uruguay-landmark"
+    ]
+  },
+  {
+    "id": "venezuela",
+    "name": "Venezuela",
+    "continent": "south-america",
+    "flag": "🌍",
+    "rating": 4.5,
+    "budget": 1879,
+    "bestSeason": "May - Oct",
+    "tripDays": 6,
+    "heroImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 85,
+    "adventureScore": 68,
+    "luxuryScore": 84,
+    "places": [
+      "venezuela-landmark"
+    ]
+  },
+  {
+    "id": "australia",
+    "name": "Australia",
+    "continent": "australia-oceania",
+    "flag": "🇦🇺",
+    "rating": 4.1,
+    "budget": 2042,
+    "bestSeason": "May - Oct",
+    "tripDays": 6,
+    "heroImage": "https://images.unsplash.com/photo-1523482596682-cd93a6e54520?auto=format&fit=crop&w=1200&q=80",
+    "popularityScore": 63,
+    "adventureScore": 57,
+    "luxuryScore": 60,
+    "places": [
+      "australia-landmark"
+    ]
+  },
+  {
+    "id": "fiji",
+    "name": "Fiji",
+    "continent": "australia-oceania",
+    "flag": "🇫🇯",
+    "rating": 4.8,
+    "budget": 1105,
+    "bestSeason": "May - Oct",
+    "tripDays": 10,
+    "heroImage": "https://images.unsplash.com/photo-1540206395-68808572332f?auto=format&fit=crop&w=1200&q=80",
+    "popularityScore": 91,
+    "adventureScore": 52,
+    "luxuryScore": 62,
+    "places": [
+      "fiji-landmark"
+    ]
+  },
+  {
+    "id": "kiribati",
+    "name": "Kiribati",
+    "continent": "australia-oceania",
+    "flag": "🌍",
+    "rating": 4.8,
+    "budget": 1854,
+    "bestSeason": "Nov - Apr",
+    "tripDays": 9,
+    "heroImage": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 81,
+    "adventureScore": 69,
+    "luxuryScore": 85,
+    "places": [
+      "kiribati-landmark"
+    ]
+  },
+  {
+    "id": "marshall-islands",
+    "name": "Marshall Islands",
+    "continent": "australia-oceania",
+    "flag": "🌍",
+    "rating": 4.6,
+    "budget": 1268,
+    "bestSeason": "May - Oct",
+    "tripDays": 7,
+    "heroImage": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 73,
+    "adventureScore": 42,
+    "luxuryScore": 58,
+    "places": [
+      "marshall-islands-landmark"
+    ]
+  },
+  {
+    "id": "micronesia",
+    "name": "Micronesia",
+    "continent": "australia-oceania",
+    "flag": "🌍",
+    "rating": 4.8,
+    "budget": 2710,
+    "bestSeason": "Sep - Nov",
+    "tripDays": 5,
+    "heroImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 71,
+    "adventureScore": 92,
+    "luxuryScore": 41,
+    "places": [
+      "micronesia-landmark"
+    ]
+  },
+  {
+    "id": "nauru",
+    "name": "Nauru",
+    "continent": "australia-oceania",
+    "flag": "🌍",
+    "rating": 4.8,
+    "budget": 1697,
+    "bestSeason": "Sep - Nov",
+    "tripDays": 10,
+    "heroImage": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 83,
+    "adventureScore": 84,
+    "luxuryScore": 59,
+    "places": [
+      "nauru-landmark"
+    ]
+  },
+  {
+    "id": "new-zealand",
+    "name": "New Zealand",
+    "continent": "australia-oceania",
+    "flag": "🇳🇿",
+    "rating": 4.6,
+    "budget": 1738,
+    "bestSeason": "May - Oct",
+    "tripDays": 10,
+    "heroImage": "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1200&q=80",
+    "popularityScore": 75,
+    "adventureScore": 87,
+    "luxuryScore": 74,
+    "places": [
+      "new-zealand-landmark"
+    ]
+  },
+  {
+    "id": "palau",
+    "name": "Palau",
+    "continent": "australia-oceania",
+    "flag": "🌍",
+    "rating": 4.1,
+    "budget": 1530,
+    "bestSeason": "Dec - Feb",
+    "tripDays": 6,
+    "heroImage": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 94,
+    "adventureScore": 51,
+    "luxuryScore": 93,
+    "places": [
+      "palau-landmark"
+    ]
+  },
+  {
+    "id": "papua-new-guinea",
+    "name": "Papua New Guinea",
+    "continent": "australia-oceania",
+    "flag": "🌍",
+    "rating": 4.9,
+    "budget": 2549,
+    "bestSeason": "Dec - Feb",
+    "tripDays": 6,
+    "heroImage": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 86,
+    "adventureScore": 73,
+    "luxuryScore": 42,
+    "places": [
+      "papua-new-guinea-landmark"
+    ]
+  },
+  {
+    "id": "samoa",
+    "name": "Samoa",
+    "continent": "australia-oceania",
+    "flag": "🌍",
+    "rating": 4,
+    "budget": 2552,
+    "bestSeason": "May - Oct",
+    "tripDays": 9,
+    "heroImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 65,
+    "adventureScore": 93,
+    "luxuryScore": 84,
+    "places": [
+      "samoa-landmark"
+    ]
+  },
+  {
+    "id": "solomon-islands",
+    "name": "Solomon Islands",
+    "continent": "australia-oceania",
+    "flag": "🌍",
+    "rating": 4.2,
+    "budget": 2792,
+    "bestSeason": "Sep - Nov",
+    "tripDays": 9,
+    "heroImage": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 88,
+    "adventureScore": 79,
+    "luxuryScore": 71,
+    "places": [
+      "solomon-islands-landmark"
+    ]
+  },
+  {
+    "id": "tonga",
+    "name": "Tonga",
+    "continent": "australia-oceania",
+    "flag": "🌍",
+    "rating": 4.2,
+    "budget": 2164,
+    "bestSeason": "May - Oct",
+    "tripDays": 6,
+    "heroImage": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 81,
+    "adventureScore": 78,
+    "luxuryScore": 71,
+    "places": [
+      "tonga-landmark"
+    ]
+  },
+  {
+    "id": "tuvalu",
+    "name": "Tuvalu",
+    "continent": "australia-oceania",
+    "flag": "🌍",
+    "rating": 4.2,
+    "budget": 2131,
+    "bestSeason": "Dec - Feb",
+    "tripDays": 9,
+    "heroImage": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 62,
+    "adventureScore": 86,
+    "luxuryScore": 89,
+    "places": [
+      "tuvalu-landmark"
+    ]
+  },
+  {
+    "id": "vanuatu",
+    "name": "Vanuatu",
+    "continent": "australia-oceania",
+    "flag": "🌍",
+    "rating": 4.2,
+    "budget": 1602,
+    "bestSeason": "Nov - Apr",
+    "tripDays": 7,
+    "heroImage": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=800&q=80",
+    "popularityScore": 71,
+    "adventureScore": 73,
+    "luxuryScore": 74,
+    "places": [
+      "vanuatu-landmark"
+    ]
+  },
+  {
+    "id": "antarctica",
+    "name": "Antarctica",
+    "continent": "antarctica",
+    "flag": "🇦🇳",
+    "rating": 4.4,
+    "budget": 644,
+    "bestSeason": "Dec - Feb",
+    "tripDays": 6,
+    "heroImage": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=1200&q=80",
+    "popularityScore": 62,
+    "adventureScore": 48,
+    "luxuryScore": 72,
+    "places": [
+      "antarctica-landmark"
+    ]
+  }
+]
